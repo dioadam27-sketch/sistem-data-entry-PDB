@@ -1,0 +1,5 @@
+{
+  "name": "Sistem Entry Data Dosen & Beban Mengajar",
+  "description": "A comprehensive data entry application for managing lecturer information, schedules, course details, and teaching loads based on complex academic spreadsheets.",
+  "requestFramePermissions": []
+}
